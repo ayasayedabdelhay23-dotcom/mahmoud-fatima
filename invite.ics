@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mahmoud and Fatima//Invitation//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mahmoud-fatima-20261210@mahmoud-fatima.vercel.app
+DTSTAMP:20261204T000000Z
+DTSTART:20261210T160000Z
+DTEND:20261210T200000Z
+SUMMARY:زفاف محمود وفاطمة
+LOCATION:قاعة كليوباترا، أمام شركة الغاز، الوراق، الجيزة
+DESCRIPTION:دعوة فرح محمود وفاطمة - الخميس ١٠ ديسمبر ٢٠٢٦ الساعة ٦ مساءً
+BEGIN:VALARM
+TRIGGER:-PT3H
+ACTION:DISPLAY
+DESCRIPTION:فرح محمود وفاطمة النهاردة
+END:VALARM
+END:VEVENT
+END:VCALENDAR
